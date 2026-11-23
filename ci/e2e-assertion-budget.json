@@ -15,28 +15,28 @@
     "testFileCount": 76,
     "liveFileCount": 187,
     "direct": {
-      "expectCalls": 1305,
-      "matcherAssertions": 1290,
+      "expectCalls": 1329,
+      "matcherAssertions": 1314,
       "nodeAssertions": 109,
       "namedAssertionHelpers": 433,
       "failCalls": 0,
       "throwGuards": 50,
       "objectFieldAssertions": 184,
-      "assertionPoints": 2066,
+      "assertionPoints": 2090,
       "generatedProbeBlocks": 91,
       "generatedProbeConditions": 214
     },
     "unique": {
-      "expectCalls": 1732,
-      "matcherAssertions": 1712,
+      "expectCalls": 1759,
+      "matcherAssertions": 1739,
       "nodeAssertions": 132,
       "namedAssertionHelpers": 680,
       "failCalls": 1,
       "throwGuards": 531,
-      "objectFieldAssertions": 266,
-      "assertionPoints": 3322,
+      "objectFieldAssertions": 267,
+      "assertionPoints": 3350,
       "generatedProbeBlocks": 220,
-      "generatedProbeConditions": 726
+      "generatedProbeConditions": 728
     },
     "fileMetricOrder": [
       "directExpectCalls",
@@ -66,7 +66,7 @@
       "test/e2e/live/gpu-double-onboard.test.ts": [21,24,21,27,1],
       "test/e2e/live/gpu-e2e.test.ts": [36,44,69,90,3],
       "test/e2e/live/hermes-discord.test.ts": [9,19,16,58,12],
-      "test/e2e/live/hermes-e2e.test.ts": [80,93,112,129,5],
+      "test/e2e/live/hermes-e2e.test.ts": [104,117,136,153,5],
       "test/e2e/live/hermes-gpu-startup.test.ts": [19,27,59,84,12],
       "test/e2e/live/hermes-inference-switch.test.ts": [37,45,53,84,1],
       "test/e2e/live/hermes-root-entrypoint-smoke.test.ts": [5,28,5,28,4],
@@ -119,7 +119,7 @@
       "test/e2e/live/state-backup-restore.test.ts": [5,12,5,12,0],
       "test/e2e/live/telegram-injection.test.ts": [19,28,26,67,12],
       "test/e2e/live/token-rotation.test.ts": [28,36,28,36,2],
-      "test/e2e/live/tunnel-lifecycle.test.ts": [0,0,8,17,4],
+      "test/e2e/live/tunnel-lifecycle.test.ts": [0,0,11,21,4],
       "test/e2e/live/whatsapp-qr-compact.test.ts": [29,35,29,35,1],
       "test/e2e/live/windows-mxc-openclaw-process-container.test.ts": [7,11,7,73,4]
     }
